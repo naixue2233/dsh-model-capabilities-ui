@@ -1,0 +1,3 @@
+- insert:
+    - id: model-capabilities-ui
+      name: "@custom/dsh-model-capabilities-ui"
